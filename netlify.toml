@@ -1,0 +1,9 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# The site is the Vite + React app in frontend/. The Spring Boot API in src/ is not built here.
+[build]
+  base = "frontend"
+  # Preview deploys can run this without installing packages first, so install them here
+  command = "npm ci && npm run build"
+  # Relative to base, so this is frontend/dist
+  publish = "dist"
